@@ -112,7 +112,7 @@ Real-world AL patterns, integration secrets, and platform deep dives. Written fo
 ### Weekly Development Breakdown
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C216%20hrs%2022%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C216%20hrs%2030%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-302%20hrs%2029%20mins-blue?style=flat)
 
@@ -120,19 +120,19 @@ Real-world AL patterns, integration secrets, and platform deep dives. Written fo
 
 ```text
 💬 Programming Languages: 
-JSON                     3 hrs 27 mins       ███████░░░░░░░░░░░░░░░░░░   28.49 % 
-Markdown                 2 hrs 34 mins       █████░░░░░░░░░░░░░░░░░░░░   21.26 % 
-PHP                      2 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   19.15 % 
-AL                       1 hr 43 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
-Text                     1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+JSON                     3 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   30.35 % 
+Markdown                 2 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   22.65 % 
+PHP                      2 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   20.40 % 
+AL                       1 hr 43 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.14 % 
+Text                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 36 mins (87.35%)
+⏱ AI Coding Time: 10 hrs 36 mins (93.06%)
 
-✍️ 14,845 lines written by AI, 25 lines written by hand (99.83% AI-written)
+✍️ 14,845 lines written by AI, 19 lines written by hand (99.87% AI-written)
 
 🔤 9,781,766 Input Tokens, 1,098,042 Output Tokens
 
@@ -145,10 +145,10 @@ Code                     16 lines            ░░░░░░░░░░░�
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.83% of written lines came from AI
+🤖 AI-Driven — 99.87% of written lines came from AI
 📚 Verbose Prompter — average 1,824 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.31% of changed lines were hand-edited
+🚀 High AI Trust — 0.27% of changed lines were hand-edited
 ```
 
 
