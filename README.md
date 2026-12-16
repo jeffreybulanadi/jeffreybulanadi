@@ -112,43 +112,43 @@ Real-world AL patterns, integration secrets, and platform deep dives. Written fo
 ### Weekly Development Breakdown
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C216%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C219%20hrs%2023%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-302%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-305%20hrs%2016%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-JSON                     3 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   30.35 % 
-Markdown                 2 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   22.65 % 
-PHP                      2 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   20.40 % 
-AL                       1 hr 43 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.14 % 
-Text                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
+JSON                     5 hrs 46 mins       ██████████████░░░░░░░░░░░   56.14 % 
+AL                       1 hr 54 mins        █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+Markdown                 1 hr 36 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
+Other                    27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
+Text                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 36 mins (93.06%)
+⏱ AI Coding Time: 9 hrs 20 mins (90.78%)
 
-✍️ 14,845 lines written by AI, 19 lines written by hand (99.87% AI-written)
+✍️ 1,327 lines written by AI, 19 lines written by hand (98.59% AI-written)
 
-🔤 9,781,766 Input Tokens, 1,098,042 Output Tokens
+🔤 11,661,368 Input Tokens, 583,688 Output Tokens
 
-💵 $186.30 Estimated AI Cost This Week
+💵 $158.73 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 148 AI Prompts
+🧠 18 AI Sessions, 153 AI Prompts
 
-Opus                     14,952 lines        █████████████████████████   99.89 % 
-Code                     16 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Opus                     1,312 lines         █████████████████████████   98.72 % 
+Code                     17 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.87% of written lines came from AI
-📚 Verbose Prompter — average 1,824 characters per prompt
+🤖 AI-Driven — 98.59% of written lines came from AI
+📚 Verbose Prompter — average 1,525 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.27% of changed lines were hand-edited
+🚀 High AI Trust — 3.2% of changed lines were hand-edited
 ```
 
 
