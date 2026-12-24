@@ -120,32 +120,29 @@ Real-world AL patterns, integration secrets, and platform deep dives. Written fo
 
 ```text
 💬 Programming Languages: 
-PHP                      22 mins             ██████████░░░░░░░░░░░░░░░   38.37 % 
-Markdown                 22 mins             ██████████░░░░░░░░░░░░░░░   38.31 % 
-Bash                     10 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.48 % 
-Blade Template           3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
+PHP                      21 mins             ████████████████████████░   95.96 % 
+Blade Template           0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 52 mins (90.45%)
+⏱ AI Coding Time: 22 mins (100.0%)
 
-✍️ 319 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 269 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 268,868 Input Tokens, 31,372 Output Tokens
+🔤 194,934 Input Tokens, 19,157 Output Tokens
 
-💵 $10.21 Estimated AI Cost This Week
+💵 $2.06 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 4 AI Prompts
+🧠 1 AI Sessions, 1 AI Prompts
 
-Opus                     330 lines           █████████████████████████   100.00 % 
-Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     280 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 94 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📝 Concise Prompter — average 49 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
