@@ -120,30 +120,13 @@ Real-world AL patterns, integration secrets, and platform deep dives. Written fo
 
 ```text
 💬 Programming Languages: 
-PHP                      21 mins             ████████████████████████░   95.96 % 
-Blade Template           0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 mins (100.0%)
-
-✍️ 269 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 194,934 Input Tokens, 19,157 Output Tokens
-
-💵 $2.06 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 1 AI Prompts
-
-Opus                     280 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 49 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
