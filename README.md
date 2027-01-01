@@ -9,7 +9,7 @@
 ### < Character_Sheet />
 
 - **Software Artisan**, crafting battle-tested solutions from startup to enterprise scale
-- **2013 · <!--CURRENT_YEAR-->2026<!--/CURRENT_YEAR-->** spanning the Microsoft and Open Source kingdoms
+- **2013 · <!--CURRENT_YEAR-->2027<!--/CURRENT_YEAR-->** spanning the Microsoft and Open Source kingdoms
 - **350+ Quests Completed** across Asia, Australia, Europe, and the United States
 - **Tech Alchemist** specializing in ERP transformations, system integrations and modular architecture
 - **DevOps Sage** orchestrating CI/CD pipelines across Azure clouds and GitHub repositories
